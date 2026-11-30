@@ -1,4 +1,5 @@
-https://incongruous-september-132.notion.site/380a28ac3aba80a0a7f9f8714f915075?source=copy_link
+### My Portfolio -> Click IMG
+[<img width="563" height="633" alt="image" src="https://github.com/user-attachments/assets/3b0ec88e-147a-4e7b-a225-e9740918c082" />](https://incongruous-september-132.notion.site/380a28ac3aba80a0a7f9f8714f915075?source=copy_link)
 
 <a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=seongsoon1818&utm_content=farm">
 <img
