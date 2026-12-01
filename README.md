@@ -17,9 +17,9 @@
 - 📫 How to reach me ...
 -->
 
-![Seongsoon's GitHub stats](https://github-readme-stats.vercel.app/api?username=seongsoon1818&show_icons=true&show=reviews,prs_merged,prs_merged_percentage&theme=tokyonight)
+![Seongsoon's GitHub stats](https://github-stats-extended.vercel.app/api?username=seongsoon1818&show_icons=true&show=reviews,prs_merged,prs_merged_percentage&theme=tokyonight)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=seongsoon1818&layout=compact&theme=tokyonight)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=seongsoon1818&layout=compact&theme=tokyonight)
 
 <!---
 seongsoon1818/seongsoon1818 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
